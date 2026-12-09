@@ -31,7 +31,7 @@
         "name": "Canned Add-On",
         "creator": "Legopitstop"
     },
-    "lpsm_basaltblocks": {
+    "lpsm_bb": {
         "name": "Basalt Blocks Add-On",
         "creator": "Legopitstop"
     },
@@ -48,6 +48,10 @@
         "creator": "Legopitstop"
     },
     "lpsm_morefood": {
+        "name": "Lot's More Food Add-On",
+        "creator": "Legopitstop"
+    },
+    "lpsm_lmf": {
         "name": "Lot's More Food Add-On",
         "creator": "Legopitstop"
     },
